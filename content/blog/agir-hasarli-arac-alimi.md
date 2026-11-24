@@ -34,6 +34,8 @@ Tek bir yakın plan yerine genel görüntüler ve ayrıntılar birlikte bulunmal
 
 Servis incelemesinde tampon, far veya başka bir aksam sökülmüş olabilir. Fotoğrafın çekildiği günle bugünkü durum farklıysa yeni kareleri gönderin. Sökülen parçaların nerede bulunduğunu ve teslimde araçla birlikte verilip verilmeyeceğini öğrenin.
 
+![Ağır hasarlı gri sedanın hasar incelemesi](/images/blog/agir-hasarli-arac-alimi-1.webp)
+
 ## Teklifi hangi bilgiler etkiler?
 
 Marka, model, yıl ve kilometre aracın kimliğini anlamamızı sağlar. Ardından darbenin yayılımını, kabin durumunu ve araç üzerindeki mevcut aksamı değerlendiririz. Aynı modelde iki aracın benzer görünen kazaları, farklı inceleme gerektirebilir. Bu nedenle yalnızca model bilgisiyle kesin bedel söylemeyiz.
