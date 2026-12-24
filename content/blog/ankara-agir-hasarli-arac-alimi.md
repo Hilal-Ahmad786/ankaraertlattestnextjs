@@ -3,6 +3,7 @@ title: "Ankara Ağır Hasarlı Araç Alımı: Rapor, Kayıt ve Teslim"
 description: "Ankara ağır hasarlı araç alımı için rapor, mevcut kayıt ve teslim kapsamını hazırlayın. Ankara PERT ile ücretsiz ekspertiz ve satış adımlarını netleştirin."
 date: 2026-12-18
 category: Pert Araç
+image: /images/blog/ankara-agir-hasarli-arac-alimi-kapak.webp
 ---
 
 Ankara ağır hasarlı araç alımı için görüşmeye başlarken yalnızca kaza fotoğrafını göndermekle yetinmeyin. Dosyadaki tespit, aracın bugünkü bütünlüğü ve mevcut tescil bilgisi de konuşulmalıdır. Ankara PERT olarak ön değerlendirmeyi bu bilgileri toplayarak başlatıyor, ücretsiz ekspertizden sonra son bedeli netleştiriyoruz.
@@ -34,6 +35,8 @@ Sigorta kapsamındaki resmî tespitle bizim aracı satın almak için yaptığı
 5. **Ödeme ve teslimi tamamlayın.** Noter devriyle bedel satıcıya geçer. Farklı resmî teslim yolunda ödeme ve belge şartları ayrıca teyit edilir.
 
 İşlemleri tamamlanan noter satışlarında aynı gün ödeme sunuyoruz. Alımını gerçekleştirdiğimiz aracın gerekli çekici masrafı ve noter satışındaki noter masrafı bize aittir. Mevcut araç borçları ve kayıt kısıtları ayrı değerlendirilir.
+
+![Ankara Ağır Hasarlı Araç Alımı sürecinde araç ve belge kontrolü](/images/blog/ankara-agir-hasarli-arac-alimi-1.webp)
 
 ## Teklifi araç durumu ve teslim kapsamı belirler
 
